@@ -1,16 +1,26 @@
-## Hi there 👋
+# Howdy, I'm GlacierParker
 
-<!--
-**GlacierParker/GlacierParker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Android developer · Kotlin & Android
 
-Here are some ideas to get you started:
+> Hello, I'm a data engineer. Speaks Latvian & Turkish. Working mostly in C. 🧩
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Spoken languages
+
+- Learning Malay & Swedish
+
+### Daily drivers
+
+- PHP, Kotlin & Android, Python & Django, Zig, Kotlin, TypeScript, React & Node.js, OCaml
+
+### Interests
+
+- databases
+- testing
+- CSS
+
+### Who am I
+
+- 🌱 Learning Greek and Danish
+- 🗣️ Speaks Korean, Hindi & a bit of Dutch
+
+_Happy coding!_
